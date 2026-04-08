@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shnoda Zkry Bakeat — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Poppins:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== LOADING SCREEN ========== -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-line"></div>
+      <div class="loader-line"></div>
+      <div class="loader-line"></div>
+      <p class="loader-text">SZB</p>
+    </div>
+  </div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-initials">SZB</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#contact" class="nav-link nav-link-cta">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="hero" class="hero">
+    <canvas id="heroCanvas" class="hero-canvas"></canvas>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag reveal-up">Furniture Technology & Industrial Design</p>
+      <h1 class="hero-name reveal-up delay-1">Shnoda Zkry<br>Bakeat</h1>
+      <p class="hero-desc reveal-up delay-2">Crafting meaningful objects at the intersection of form, function, and materiality — based in Port Said, Egypt.</p>
+      <div class="hero-actions reveal-up delay-3">
+        <a href="#projects" class="btn btn-primary">View Work</a>
+        <a href="#about" class="btn btn-outline">About Me</a>
+      </div>
+      <div class="hero-scroll-indicator reveal-up delay-4">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+    <!-- Decorative geometric elements -->
+    <div class="hero-geo hero-geo-1"></div>
+    <div class="hero-geo hero-geo-2"></div>
+    <div class="hero-geo hero-geo-3"></div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-number">01</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrapper reveal-left">
+          <div class="about-image-frame">
+            <img src="https://picsum.photos/seed/shnoda-about/800/566.jpg" alt="Shnoda Zkry Bakeat - Industrial Design" class="about-image" loading="lazy">
+          </div>
+          <div class="about-image-label">
+            <span>Port Said, Egypt</span>
+          </div>
+        </div>
+        <div class="about-content reveal-right">
+          <h3 class="about-heading">Designing with Purpose</h3>
+          <p class="about-text">I'm Shnoda Zkry Bakeat, a Furniture Technology and Industrial Design student with a deep passion for creating objects that balance aesthetics with functionality. My work is rooted in understanding materials, manufacturing processes, and the human experience.</p>
+          <p class="about-text">Growing up in Port Said — a city with a rich industrial heritage — I've always been drawn to the craft of making. From initial concept sketches to prototyping and final production, I immerse myself in every stage of the design process.</p>
+          <p class="about-text">I believe great design doesn't shout — it speaks through proportion, material honesty, and attention to detail. My goal is to contribute to Egypt's growing design industry by creating furniture and products that are both culturally resonant and globally competitive.</p>
+          <div class="about-details">
+            <div class="about-detail-item">
+              <span class="detail-label">Location</span>
+              <span class="detail-value">Port Said, Egypt</span>
+            </div>
+            <div class="about-detail-item">
+              <span class="detail-label">Field</span>
+              <span class="detail-value">Furniture & Industrial Design</span>
+            </div>
+            <div class="about-detail-item">
+              <span class="detail-label">Focus</span>
+              <span class="detail-value">Product & Furniture Design</span>
+            </div>
+            <div class="about-detail-item">
+              <span class="detail-label">Status</span>
+              <span class="detail-value">Open to Opportunities</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-number">02</span>
+        <h2 class="section-title">Skills</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+        <!-- Skill 1: PHP -->
+        <div class="skill-card reveal-up delay-0">
+          <div class="skill-icon">
+            <i class="fa-brands fa-php"></i>
+          </div>
+          <h4 class="skill-name">PHP</h4>
+          <div class="skill-bar-wrapper">
+            <div class="skill-bar" data-width="75">
+              <div class="skill-bar-fill"></div>
+            </div>
+            <span class="skill-percent">75%</span>
+          </div>
+          <p class="skill-desc">Web development logic, dynamic content, and backend fundamentals.</p>
+        </div>
+        <!-- Skill 2: Graphic Design -->
+        <div class="skill-card reveal-up delay-1">
+          <div class="skill-icon">
+            <i class="fa-solid fa-pen-nib"></i>
+          </div>
+          <h4 class="skill-name">Graphic Design</h4>
+          <div class="skill-bar-wrapper">
+            <div class="skill-bar" data-width="85">
+              <div class="skill-bar-fill"></div>
+            </div>
+            <span class="skill-percent">85%</span>
+          </div>
+          <p class="skill-desc">Visual identity, typography, layout design, and brand systems.</p>
+        </div>
+        <!-- Skill 3: Communication -->
+        <div class="skill-card reveal-up delay-2">
+          <div class="skill-icon">
+            <i class="fa-solid fa-comments"></i>
+          </div>
+          <h4 class="skill-name">Communication</h4>
+          <div class="skill-bar-wrapper">
+            <div class="skill-bar" data-width="90">
+              <div class="skill-bar-fill"></div>
+            </div>
+            <span class="skill-percent">90%</span>
+          </div>
+          <p class="skill-desc">Presenting ideas clearly, client relations, and design storytelling.</p>
+        </div>
+        <!-- Skill 4: Teamwork -->
+        <div class="skill-card reveal-up delay-3">
+          <div class="skill-icon">
+            <i class="fa-solid fa-people-group"></i>
+          </div>
+          <h4 class="skill-name">Teamwork</h4>
+          <div class="skill-bar-wrapper">
+            <div class="skill-bar" data-width="88">
+              <div class="skill-bar-fill"></div>
+            </div>
+            <span class="skill-percent">88%</span>
+          </div>
+          <p class="skill-desc">Collaborative design processes, workshop coordination, and group projects.</p>
+        </div>
+      </div>
+      <!-- Additional tool icons -->
+      <div class="skills-tools reveal-up">
+        <span class="tools-label">Tools & Software:</span>
+        <div class="tools-list">
+          <span class="tool-tag"><i class="fa-solid fa-cube"></i> AutoCAD</span>
+          <span class="tool-tag"><i class="fa-solid fa-bezier-curve"></i> Rhino 3D</span>
+          <span class="tool-tag"><i class="fa-solid fa-palette"></i> Photoshop</span>
+          <span class="tool-tag"><i class="fa-solid fa-vector-square"></i> Illustrator</span>
+          <span class="tool-tag"><i class="fa-solid fa-pen-ruler"></i> InDesign</span>
+          <span class="tool-tag"><i class="fa-solid fa-screwdriver-wrench"></i> Woodworking</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE SECTION ========== -->
+  <section id="experience" class="section experience">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-number">03</span>
+        <h2 class="section-title">Experience</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal-up">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-badge">Training</div>
+            <h3 class="timeline-title">Pinocchio Wood Industries Factory</h3>
+            <p class="timeline-period">Practical Training Program</p>
+            <p class="timeline-desc">Hands-on experience in a professional wood manufacturing environment. Gained practical knowledge of CNC machining, wood joining techniques, finishing processes, and production workflow management. Worked alongside skilled craftsmen to understand the bridge between design intent and manufacturing reality.</p>
+            <div class="timeline-tags">
+              <span>CNC Operations</span>
+              <span>Wood Joinery</span>
+              <span>Finishing</span>
+              <span>Production Flow</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal-up">
+          <div class="timeline-marker">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-badge">Education</div>
+            <h3 class="timeline-title">Furniture Technology & Industrial Design</h3>
+            <p class="timeline-period">Ongoing Studies</p>
+            <p class="timeline-desc">Comprehensive study program covering furniture design history, ergonomics, materials science, manufacturing technology, and design methodology. Engaged in multiple studio projects from concept through prototyping to final presentation.</p>
+            <div class="timeline-tags">
+              <span>Design Thinking</span>
+              <span>Ergonomics</span>
+              <span>Materials</span>
+              <span>Prototyping</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-number">04</span>
+        <h2 class="section-title">Projects</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card reveal-up delay-0">
+          <div class="project-image-wrapper">
+            <img src="https://picsum.photos/seed/furniture-chair-modern/800/566.jpg" alt="Modern Seating Design" class="project-image" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-view"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Ergonomic Lounge Chair</h3>
+            <p class="project-desc">A minimalist seating solution exploring bent plywood forms and ergonomic comfort through parametric design methods.</p>
+            <div class="project-tags">
+              <span>Furniture</span>
+              <span>Plywood</span>
+              <span>Ergonomics</span>
+            </div>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card reveal-up delay-1">
+          <div class="project-image-wrapper">
+            <img src="https://picsum.photos/seed/wood-table-design/800/566.jpg" alt="Dining Table Design" class="project-image" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-view"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Modular Dining System</h3>
+            <p class="project-desc">A versatile dining set designed for compact urban living, featuring interlocking joinery and solid wood construction.</p>
+            <div class="project-tags">
+              <span>Modular</span>
+              <span>Solid Wood</span>
+              <span>Urban</span>
+            </div>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="project-card reveal-up delay-2">
+          <div class="project-image-wrapper">
+            <img src="https://picsum.photos/seed/shelf-industrial-design/800/566.jpg" alt="Storage System Design" class="project-image" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-view"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Wall Storage System</h3>
+            <p class="project-desc">An asymmetric shelving unit combining metal and reclaimed wood, inspired by Port Said's industrial architecture.</p>
+            <div class="project-tags">
+              <span>Storage</span>
+              <span>Metal + Wood</span>
+              <span>Industrial</span>
+            </div>
+          </div>
+        </div>
+        <!-- Project 4 -->
+        <div class="project-card reveal-up delay-3">
+          <div class="project-image-wrapper">
+            <img src="https://picsum.photos/seed/lighting-design-lamp/800/566.jpg" alt="Lighting Design" class="project-image" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-view"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Ambient Floor Lamp</h3>
+            <p class="project-desc">A sculptural lighting piece exploring the interplay of light and shadow through CNC-milled diffuser panels.</p>
+            <div class="project-tags">
+              <span>Lighting</span>
+              <span>CNC</span>
+              <span>Sculptural</span>
+            </div>
+          </div>
+        </div>
+        <!-- Project 5 -->
+        <div class="project-card reveal-up delay-0">
+          <div class="project-image-wrapper">
+            <img src="https://picsum.photos/seed/workspace-desk-study/800/566.jpg" alt="Workspace Design" class="project-image" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-view"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Adaptive Workspace</h3>
+            <p class="project-desc">A height-adjustable desk system with integrated cable management, designed for the modern hybrid worker.</p>
+            <div class="project-tags">
+              <span>Workspace</span>
+              <span>Adjustable</span>
+              <span>Functional</span>
+            </div>
+          </div>
+        </div>
+        <!-- Project 6 -->
+        <div class="project-card reveal-up delay-1">
+          <div class="project-image-wrapper">
+            <img src="https://picsum.photos/seed/outdoor-furniture-garden/800/566.jpg" alt="Outdoor Furniture" class="project-image" loading="lazy">
+            <div class="project-overlay">
+              <span class="project-view"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3 class="project-title">Outdoor Bench Collection</h3>
+            <p class="project-desc">Weather-resistant seating for public spaces, using locally sourced materials and community-centered design principles.</p>
+            <div class="project-tags">
+              <span>Outdoor</span>
+              <span>Public</span>
+              <span>Sustainable</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ACHIEVEMENTS SECTION ========== -->
+  <section id="achievements" class="section achievements">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-number">05</span>
+        <h2 class="section-title">Achievements</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="achievements-grid">
+        <div class="achievement-card reveal-up delay-0">
+          <div class="achievement-number" data-target="12">0</div>
+          <div class="achievement-label">Projects Completed</div>
+          <div class="achievement-icon"><i class="fa-solid fa-drafting-compass"></i></div>
+        </div>
+        <div class="achievement-card reveal-up delay-1">
+          <div class="achievement-number" data-target="3">0</div>
+          <div class="achievement-label">Years of Study</div>
+          <div class="achievement-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        </div>
+        <div class="achievement-card reveal-up delay-2">
+          <div class="achievement-number" data-target="6">0</div>
+          <div class="achievement-label">Software Mastered</div>
+          <div class="achievement-icon"><i class="fa-solid fa-laptop-code"></i></div>
+        </div>
+        <div class="achievement-card reveal-up delay-3">
+          <div class="achievement-number" data-target="1">0</div>
+          <div class="achievement-label">Industry Training</div>
+          <div class="achievement-icon"><i class="fa-solid fa-industry"></i></div>
+        </div>
+      </div>
+      <!-- Additional achievement cards -->
+      <div class="achievements-extra reveal-up">
+        <div class="extra-card">
+          <div class="extra-icon"><i class="fa-solid fa-award"></i></div>
+          <div class="extra-content">
+            <h4>Design Studio Excellence</h4>
+            <p>Recognized for outstanding project execution and design thinking in studio coursework.</p>
+          </div>
+        </div>
+        <div class="extra-card">
+          <div class="extra-icon"><i class="fa-solid fa-handshake"></i></div>
+          <div class="extra-content">
+            <h4>Workshop Leadership</h4>
+            <p>Led group fabrication workshops, coordinating teams through complex build processes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-number">06</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <h3 class="contact-heading">Let's create something meaningful together.</h3>
+          <p class="contact-desc">Whether you have a project in mind, a collaboration opportunity, or just want to say hello — I'd love to hear from you.</p>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Port Said, Egypt</span>
+            </div>
+            <div class="contact-detail">
+              <i class="fa-solid fa-envelope"></i>
+              <span>shnoda.bakeat@email.com</span>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://behance.net" target="_blank" rel="noopener" class="social-link" aria-label="Behance">
+              <i class="fa-brands fa-behance"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/201000000000" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrapper reveal-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="your@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="What's this about?">
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell me about your project..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-left">
+          <span class="footer-logo">SZB</span>
+          <p class="footer-tagline">Furniture Technology & Industrial Design</p>
+        </div>
+        <div class="footer-center">
+          <p class="footer-copy">&copy; 2025 Shnoda Zkry Bakeat. All rights reserved.</p>
+        </div>
+        <div class="footer-right">
+          <div class="footer-social">
+            <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://behance.net" target="_blank" rel="noopener" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/201000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== SCROLL TO TOP ========== -->
+  <button id="scrollTop" class="scroll-top" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
